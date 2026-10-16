@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@ares/observability": "workspace:*",
-    "@hono/node-server": "^1.19.7",
+    "@hono/node-server": "^2.0.10",
     "hono": "^4.11.3",
     "pg": "^8.16.3",
     "tsx": "^4.21.0"
